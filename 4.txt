@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Resume</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f4f8; color: #1f2937; padding: 20px;">
+
+  <div style="max-width: 800px; margin: 0 auto; background: white; border: 1px solid #ccc; border-radius: 8px; padding: 30px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
+    <div style="text-align:center;">
+      <h1 style="color: #0f172a;">NITHYAN S</h1>
+      <p><b>Email:</b> <a href="mailto:nithyan@example.com">nithyan@example.com</a></p>
+      <p><b>Phone:</b> +91 9876543210</p>
+    </div>
+    <hr>
+
+    <h2 style="color: #2563eb;">Career Objective</h2>
+    <p>I am a <i>dedicated and enthusiastic</i> Computer Science student seeking opportunities in web and software development.</p>
+
+    <h2 style="color: #2563eb;">Education</h2>
+    <ul>
+      <li><b>B.Tech in CSE</b> – XYZ University (2021–2025)</li>
+      <li><b>HSC</b> – ABC School (2019–2021)</li>
+    </ul>
+
+    <h2 style="color: #2563eb;">Technical Skills</h2>
+    <ul>
+      <li>Languages: <b>Python</b>, <b>JavaScript</b>, C++</li>
+      <li>Web: <b>HTML</b>, <b>CSS</b>, <b>React</b>, Node.js</li>
+      <li>Database: <b>MySQL</b>, MongoDB</li>
+    </ul>
+
+    <h2 style="color: #2563eb;">Projects</h2>
+    <p><b>AI-Powered Chatbot for Data Analytics</b><br>
+    Built a chatbot using FastAPI, React, and LLM to generate graphs and SQL queries dynamically.</p>
+
+    <h2 style="color: #2563eb;">Achievements</h2>
+    <ul>
+      <li>Interned at Deloitte as a Product Engineer</li>
+      <li>Conducted coding workshops at Linux Campus Club</li>
+    </ul>
+
+    <h2 style="color: #2563eb;">Contact</h2>
+    <p>Visit my portfolio: <a href="https://yourportfolio.com" target="_blank">https://yourportfolio.com</a></p>
+
+  </div>
+
+</body>
+</html>

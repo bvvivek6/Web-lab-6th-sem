@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JSS STU - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #d3d3d3;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #222;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .navbar a {
+      display: inline-block;
+      color: white;
+      text-decoration: none;
+      padding: 16px 20px;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      background-color: #575757;
+    }
+
+    /* Main Content */
+    .main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .main h2 {
+      color: blue;
+      font-size: 28px;
+    }
+
+    .main p {
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .read-more-btn {
+      margin-top: 20px;
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .read-more-btn:hover {
+      background-color: #555;
+    }
+
+    /* Additional Links Section */
+    .links-section {
+      padding: 40px 20px;
+    }
+
+    .links-section h2 {
+      color: blue;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .info-boxes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .box {
+      background-color: white;
+      border-radius: 8px;
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .box h3 {
+      color: blue;
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .box p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <a href="#">About</a>
+    <a href="#">Academic</a>
+    <a href="#">Research</a>
+    <a href="#">Programmes</a>
+    <a href="#">Placement</a>
+    <a href="#">Time Table</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <!-- Welcome Section -->
+  <div class="main">
+    <h2>Welcome To Our Campus</h2>
+    <img src="https://sjceplacements.org/jssstulogo.jpg" 
+         alt="JSS STU Campus" 
+         width="600" 
+         style="border-radius: 12px; margin: 20px 0;" /> 
+    <p>
+      JSS STU University is built on a strong reputation of SJCE, Mysuru, and passionately committed to providing education in Science, Technology, Engineering & Mathematics (STEM) and Management. 
+      It is steadfast to find solutions to some of the great challenges of our time through scientific research and technological innovations.
+      The institution has a reputation for academic excellence in professionally oriented programs and extra-curricular activities, making it a lucrative option for students across India.
+    </p>
+    <button class="read-more-btn">READ MORE</button>
+  </div>
+
+  <!-- Additional Links Section -->
+  <div class="links-section">
+    <h2>Additional links</h2>
+    <div class="info-boxes">
+      <div class="box">
+        <h3>JSS Science and Technology University</h3>
+        <p>0821-123456</p>
+        <p>0821-678987</p>
+        <p>contact@jssstuuniv.in</p>
+      </div>
+      <div class="box">
+        <h3>JSS Science and Technology University</h3>
+        <p>0821-123456</p>
+        <p>0821-678987</p>
+        <p>contact@jssstuuniv.in</p>
+      </div>
+      <div class="box">
+        <h3>JSS Science and Technology University</h3>
+        <p>0821-123456</p>
+        <p>0821-678987</p>
+        <p>contact@jssstuuniv.in</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

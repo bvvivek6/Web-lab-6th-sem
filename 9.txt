@@ -1,0 +1,208 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title>XHTML Validation Form</title>
+    <style type="text/css">
+      .container {
+        margin: 50px auto;
+        width: 400px;
+        padding: 30px;
+        background-color: #f5f5f5;
+        border-radius: 10px;
+        box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.5);
+      }
+
+      input {
+        font-size: 12px;
+        padding: 10px;
+        margin: 5px 0;
+        margin-bottom: 30px;
+        border-radius: 2px;
+        width: 90%;
+      }
+
+      button,
+      input[type="submit"] {
+        font-size: 18px;
+        background-color: rgb(255, 79, 79);
+        padding: 10px;
+        width: 100%;
+        border: none;
+        cursor: pointer;
+        margin-top: 15px;
+      }
+    </style>
+
+    <script type="text/javascript">
+      function validate() {
+        var userId = document.getElementById("user").value;
+        var name = document.getElementById("name").value;
+        var password = document.getElementById("password").value;
+        var email = document.getElementById("email").value;
+
+        var userIdRegex = /^[a-zA-Z0-9]{5,12}$/;
+        var nameRegex = /^[a-zA-Z ]{15,}$/;
+        var passwordRegex = /^(?=.*[A-Z])(?=.*[a-zA-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,}$/;
+        var emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[A-Za-z]{2,}$/;
+
+        if (!userIdRegex.test(userId)) {
+          alert("User ID must be between 5 to 12 characters and alphanumeric.");
+          return false;
+        }
+
+        if (!nameRegex.test(name)) {
+          alert("Name must be at least 15 alphabetic characters.");
+          return false;
+        }
+
+        if (!passwordRegex.test(password)) {
+          alert("Password must be 8+ characters, one uppercase, one symbol, and numbers.");
+          return false;
+        }
+
+        if (!emailRegex.test(email)) {
+          alert("Invalid email format.");
+          return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+      }
+    </script>
+  </head>
+
+  <body>
+    <div class="container">
+      <form onsubmit="return validate();" action="#">
+        <h1 style="text-align: center;">Validation Form</h1>
+
+        <label for="user">Enter Your User ID</label>
+        <input type="text" id="user" name="user" />
+
+        <label for="name">Enter Your Name</label>
+        <input type="text" id="name" name="name" />
+
+        <label for="password">Enter Your Password</label>
+        <input type="password" id="password" name="password" />
+
+        <label for="email">Enter Your Email ID</label>
+        <input type="text" id="email" name="email" />
+
+        <input type="submit" value="Submit" />
+      </form>
+    </div>
+  </body>
+</html>
+
+<!-- 
+other method---------------------------------------
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <title>Registration Page</title>
+    <style type="text/css">
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            background-color: #f5f5f5;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            width: 350px;
+            text-align: center;
+        }
+        input {
+        	font-size:12px;
+            width: 95%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+    <script type="text/javascript">
+        function validateForm() {
+            var uid = document.getElementById("uid").value.trim();
+            var name = document.getElementById("name").value.trim();
+            var pass = document.getElementById("pass").value.trim();
+            var email = document.getElementById("email").value.trim();
+
+            if (uid.length < 5 || uid.length > 12) {
+                alert("User ID must be between 5 and 12 characters.");
+                return false;
+            }
+
+            if (name.length < 15) {
+                alert("Name must be at least 15 characters long.");
+                return false;
+            }
+            for (var i = 0; i < name.length; i++) {
+                var ch = name.charAt(i);
+                if (!((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z') || ch === ' ')) {
+                    alert("Name must contain only alphabets.");
+                    return false;
+                }
+            }
+
+            if (pass.length !== 8) {
+                alert("Password must be exactly 8 characters.");
+                return false;
+            }
+            var hasUpper = false, hasNumber = false, hasSpecial = false;
+            var specials = "!@#$%^&*";
+            for (var j = 0; j < pass.length; j++) {
+                var c = pass.charAt(j);
+                if (c >= 'A' && c <= 'Z') hasUpper = true;
+                else if (c >= '0' && c <= '9') hasNumber = true;
+                else if (specials.indexOf(c) !== -1) hasSpecial = true;
+            }
+            if (!(hasUpper && hasNumber && hasSpecial)) {
+                alert("Password must contain an uppercase letter, a number, and a special character (!@#$%^&*).");
+                return false;
+            }
+
+            if (email.indexOf("@") === -1 || email.indexOf(".") === -1 || email.indexOf("@") > email.lastIndexOf(".")) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+
+            alert("Registration Successful!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Page</h2>
+        <form action="#" method="post" onsubmit="return validateForm()">
+            <label for="uid">User ID:</label>
+            <input type="text" id="uid" name="uid" />
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" />
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass" />
+
+            <label for="email">E-mail:</label>
+            <input type="text" id="email" name="email" />
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html> -->
